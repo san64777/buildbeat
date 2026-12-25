@@ -25,3 +25,9 @@ CLAUDE.md
 PLAN.md
 research/
 docs/
+
+# OS junk (macOS / Windows / WSL); .DS_Store is listed above
+._*
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
